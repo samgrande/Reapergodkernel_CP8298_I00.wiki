@@ -6,5 +6,5 @@ this kernel is made with an aim to deliver maximum performance and efficiency to
 The build is still in progress when its done links will be published 😃 
 
 
-                                        ******Some screenshots:- ******
+                                      
 
